@@ -16,7 +16,7 @@
   color-scheme:light;
   --surface:#fbf6ee; --surface-container-low:#f6efe6; --surface-container:#f1e9df; --surface-container-high:#ebe2d6;
   --on-surface:#1f1a16; --on-surface-variant:#54463d; --outline:#85736a; --outline-variant:#d9c7bc;
-  --primary:#03c03c; --on-primary:#ffffff; --primary-container:#ccf5d4; --on-primary-container:#00290a;
+  --primary:#03c03c; --primary-hover:#029e31; --on-primary:#ffffff; --primary-container:#ccf5d4; --on-primary-container:#00290a;
   --highlight:#fc9500; --on-highlight:#2b1700;
   --font-sans:"Google Sans Flex",system-ui,-apple-system,"Segoe UI",sans-serif;
   --font-display:Fraunces,"Iowan Old Style",Georgia,serif;
@@ -61,7 +61,7 @@ body{
 }
 .zero-shape svg{width:100%;height:100%;overflow:visible}
 .zero-shape path{fill:var(--primary);transition:fill 260ms var(--ease)}
-.hero-404:hover .zero-shape path{fill:var(--highlight)}
+.hero-404:hover .zero-shape path{fill:var(--primary-hover)}
 .zero-shape span{
   position:relative;grid-area:1/1;font-family:var(--font-display);font-style:italic;font-size:.34em;
   color:var(--on-primary);letter-spacing:0;z-index:1;
@@ -118,7 +118,7 @@ canvas{display:block;width:100%;height:100%}
   color:var(--on-surface);font:inherit;font-size:13px;font-weight:600;cursor:pointer;
   transition:border-radius 220ms var(--ease),background-color 150ms linear,color 150ms linear;
 }
-.jump-btn:hover,.jump-btn:focus-visible{background:var(--highlight);color:var(--on-highlight);outline:none}
+.jump-btn:hover,.jump-btn:focus-visible{background:var(--primary);color:var(--on-primary);outline:none}
 .jump-btn:active{border-radius:10px}
 
 .actions{
@@ -130,14 +130,14 @@ canvas{display:block;width:100%;height:100%}
   background:var(--primary);color:var(--on-primary);text-decoration:none;font-weight:600;font-size:15px;
   transition:border-radius 260ms var(--spring),background-color 180ms linear,color 180ms linear;
 }
-.cta:hover,.cta:focus-visible{background:var(--highlight);color:var(--on-highlight);outline:none}
+.cta:hover,.cta:focus-visible{background:var(--primary-hover);color:var(--on-primary);outline:none}
 .cta:active{border-radius:16px}
 .cta .go{
   width:38px;height:38px;border-radius:50%;display:grid;place-items:center;
   background:var(--on-primary);color:var(--primary);font-size:18px;font-weight:700;
   transition:transform 320ms var(--spring),background-color 180ms linear,color 180ms linear;
 }
-.cta:hover .go,.cta:focus-visible .go{background:var(--on-highlight);color:var(--highlight);transform:translateX(-2px) rotate(-12deg)}
+.cta:hover .go,.cta:focus-visible .go{background:var(--on-primary);color:var(--primary-hover);transform:translateX(-2px) rotate(-12deg)}
 @media (max-width:520px){
   .f1,.f2{display:none}
   .canvas-wrap{height:170px}

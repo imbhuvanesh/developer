@@ -6,6 +6,8 @@ window.__boot = function () {
   const FULL_NAME = 'Bhuvanesh A';
   const PROFESSION = 'Freelance Developer & Video Editor';
   const EMAIL = 'iambhuvanesh.a@gmail.com';
+  const WHATSAPP_NUMBER = '919944725379';
+  const WHATSAPP_URL = 'https://wa.me/' + WHATSAPP_NUMBER;
 
   const LINKS = {
     gmail: 'mailto:' + EMAIL,
@@ -442,15 +444,17 @@ window.__boot = function () {
         setMsg('Please complete all project fields before submitting.');
         return;
       }
-      const subject = encodeURIComponent('New Project Inquiry: ' + projectType + ' — ' + name.trim());
-      const body = encodeURIComponent(
+      const text = encodeURIComponent(
+        'Hi Bhuvanesh, I would like to start a project.\n\n' +
         'Name: ' + name.trim() + '\n' +
         'Email: ' + email.trim() + '\n' +
         'Project Type: ' + projectType + '\n\n' +
         'Project Description:\n' + description.trim()
       );
-      setMsg('Project inquiry prepared for ' + projectType + '.');
-      window.location.href = 'mailto:' + EMAIL + '?subject=' + subject + '&body=' + body;
+      const waHref = WHATSAPP_URL + '?text=' + text;
+      setMsg('Opening WhatsApp for ' + projectType + '.');
+      const win = window.open(waHref, '_blank', 'noopener,noreferrer');
+      if (!win) window.location.href = waHref;
     };
 
     return html`<section class="contact wrap" id="contact">
@@ -555,7 +559,7 @@ window.__boot = function () {
             <div class="hero-ctas">
               <div class="ex-row">
                 <a class="ex-press ex-btn v-filled size-sm" href="#work"><span class="ex-icon" aria-hidden="true" data-icon="arrow_downward"></span>See my work</a>
-                <a class="ex-press ex-btn v-outlined size-sm" href="#contact">Start a project</a>
+                <a class="ex-press ex-btn v-outlined size-sm" href=${WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Start a project</a>
               </div>
             </div>
           </div>
@@ -568,7 +572,7 @@ window.__boot = function () {
             <div class="body muted">
               <p>I build modern websites, develop applications, and create engaging video content that combines creativity with purpose.</p>
               <p>I focus on crafting solutions that are visually appealing, functional, and user-friendly. With every project, I strive to learn, innovate, and deliver work that brings ideas to life.</p>
-              <a class="link-arrow" href="#contact" style=${{ alignSelf: 'flex-start', marginTop: '8px' }}>Start a project<span class="ex-icon" aria-hidden="true" data-icon="arrow_outward"></span></a>
+              <a class="link-arrow" href=${WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style=${{ alignSelf: 'flex-start', marginTop: '8px' }}>Start a project<span class="ex-icon" aria-hidden="true" data-icon="arrow_outward"></span></a>
             </div>
           </div>
         </section>
