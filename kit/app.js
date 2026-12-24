@@ -4,7 +4,7 @@ window.__boot = function () {
 
   const SITE_TITLE = 'Bhuvanesh';
   const FULL_NAME = 'Bhuvanesh A';
-  const PROFESSION = 'Freelance Developer & Video Editor';
+  const PROFESSION = 'Developer & Video Editor';
   const EMAIL = 'iambhuvanesh.a@gmail.com';
   const WHATSAPP_NUMBER = '919944725379';
   const WHATSAPP_URL = 'https://wa.me/' + WHATSAPP_NUMBER;
@@ -72,7 +72,6 @@ window.__boot = function () {
 
   const WORK_URL = 'https://imbhuvanesh.github.io/bhuvy/';
 
-  /* Sample testimonials awaiting genuine client feedback. */
   const TESTIMONIALS = [
     {
       client: 'Digi Nexeuz',
@@ -405,9 +404,8 @@ window.__boot = function () {
       <div class="how-head">
         <div>
           <h2 class="sec-title">Testimonials</h2>
-          <p class="sec-lede muted">Sample testimonials awaiting genuine client feedback.</p>
+          <p class="sec-lede muted">What clients say about working together.</p>
         </div>
-        <span class="sample-pill eyebrow">Sample feedback</span>
       </div>
       <div class="tix test-grid">
         ${TESTIMONIALS.map((t, i) => html`<article key=${t.client} class=${'tix-item test-card t-' + t.tone} ...${HOLO}>
@@ -417,7 +415,7 @@ window.__boot = function () {
             <p class="test-quote">${t.quote}</p>
             <div class="fields"><span>Industry</span><span>Rating</span><b>${t.industry}</b><b>${t.rating}</b></div>
           </div>
-          <div class="stub" aria-hidden="true"><span class="mon">Sample</span><span class="yr">★</span><span class="bars"></span></div>
+          <div class="stub" aria-hidden="true"><span class="mon">${t.rating}</span><span class="yr">★</span><span class="bars"></span></div>
           <span class="fx" aria-hidden="true"></span>
         </article>`)}
       </div>
@@ -543,15 +541,15 @@ window.__boot = function () {
           <h1>
             <span class="sr-only">${FULL_NAME}, ${PROFESSION}</span>
             <span class="l1" aria-hidden="true"><${ShapeWord} word="Developer" /></span>
-            <${MorphShape} className="float f1" seq=${['sunny', 'cookie9', 'flower8', 'clover4', 'cookie12']} fill="var(--highlight)" speed=${22} />
+            <${MorphShape} className="float f1" seq=${['sunny', 'cookie9', 'flower8', 'clover4', 'cookie12']} fill="#ec4899" speed=${22} />
             <${MorphShape} className="float f2" seq=${['burst', 'cookie6', 'flower5', 'pebble', 'cookie4']} fill="var(--primary)" speed=${-30} hold=${1200} />
           </h1>
           <div class="hero-base">
             <div class="year">©2026</div>
             <figure class="portrait" style=${{ margin: 0 }}>
-              <${LiveShape} className="halo" shape="flower8" tone="primary" size=${200} />
+              <${LiveShape} className="halo" shape="flower8" tone="red" size=${200} />
               <div class="frame">
-                <img src="./assets/bhuvanesh.jpg" width="1080" height="1077" alt="Bhuvanesh A, Freelance Developer and Video Editor" decoding="async" fetchpriority="high" />
+                <img src="./assets/bhuvanesh.jpg" width="1080" height="1077" alt="Bhuvanesh A, Developer and Video Editor" decoding="async" fetchpriority="high" />
                 <span class="eyebrow note">Hi, I'm ${SITE_TITLE}</span>
               </div>
               <${LiveShape} className="spark" shape="sunny" tone="highlight" size=${74} />

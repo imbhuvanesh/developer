@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#fbf6ee">
 <link rel="icon" href="./favicon.jpg" type="image/jpeg">
-<title>Bhuvanesh | Freelance Developer &amp; Video Editor</title>
-<meta name="description" content="Bhuvanesh A is a Freelance Developer and Video Editor building modern websites, functional applications, and engaging visual stories.">
+<title>Bhuvanesh | Developer &amp; Video Editor</title>
+<meta name="description" content="Bhuvanesh A is a Developer and Video Editor building modern websites, functional applications, and engaging visual stories.">
 <meta name="author" content="Bhuvanesh A">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Bhuvanesh">
-<meta property="og:title" content="Bhuvanesh | Freelance Developer &amp; Video Editor">
-<meta property="og:description" content="I'm Bhuvanesh A, a Freelance Developer and Video Editor passionate about turning ideas into impactful digital experiences.">
+<meta property="og:title" content="Bhuvanesh | Developer &amp; Video Editor">
+<meta property="og:description" content="I'm Bhuvanesh A, a Developer and Video Editor passionate about turning ideas into impactful digital experiences.">
 <meta property="og:locale" content="en_US">
 <link rel="preload" as="image" href="./assets/bhuvanesh.jpg" fetchpriority="high">
 <style>*,*::before,*::after{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
@@ -49,7 +49,7 @@ html.fl .ex-icon{color:transparent}
   "@type": "Person",
   "name": "Bhuvanesh A",
   "alternateName": "Bhuvanesh",
-  "jobTitle": "Freelance Developer & Video Editor",
+  "jobTitle": "Developer & Video Editor",
   "email": "mailto:iambhuvanesh.a@gmail.com",
   "knowsAbout": [
     "Web Development",
@@ -138,6 +138,7 @@ section[id]{scroll-margin-top:96px}
 .ex-shape.t-secondary-container{--shape-fill:var(--secondary-container);--shape-ink:var(--on-secondary-container)}
 .ex-shape.t-tertiary-container{--shape-fill:var(--tertiary-container);--shape-ink:var(--on-tertiary-container)}
 .ex-shape.t-highlight{--shape-fill:var(--highlight);--shape-ink:var(--on-highlight)}
+.ex-shape.t-red{--shape-fill:#e53935;--shape-ink:#ffffff}
 .ex-snack{display:flex;align-items:center;gap:var(--space-2);min-height:48px;padding:0 var(--space-2) 0 var(--space-4);border-radius:var(--shape-sm);background:var(--inverse-surface);color:var(--inverse-on-surface);box-shadow:var(--elevation-3);font-size:14px}
 .ex-snack span.msg{flex:1;min-width:0;padding:var(--space-3) 0}
 .ex-snack button{background:transparent;color:var(--inverse-primary);height:40px;padding:0 var(--space-3);border-radius:var(--shape-full);font-weight:600;font-size:14px}
@@ -215,13 +216,24 @@ section[id]{scroll-margin-top:96px}
 .sw{animation:sw-squash 12.8s var(--ease) infinite;animation-delay:calc(var(--d,0s) - 2.3s)}
 .sw-t::before{content:attr(data-t)}
 .sw-probe{position:absolute;left:0;top:0;visibility:hidden;pointer-events:none;white-space:nowrap;font-stretch:64%;animation:none}
-.glyph-o{display:inline-block;box-sizing:border-box;width:.78em;height:.72em;border:.13em solid currentColor;border-radius:999px;margin:0 .015em -.012em .005em;vertical-align:baseline;animation:sw-o 12.8s var(--ease) infinite;animation-delay:calc(var(--d,0s) - 2.3s)}
+.glyph-o{display:inline-block;box-sizing:border-box;width:.78em;height:.72em;border:.13em solid currentColor;border-radius:999px;margin:0 .015em -.012em .005em;vertical-align:baseline;animation:sw-o 12.8s var(--ease) infinite,sw-o-color 51.2s var(--ease) infinite;animation-delay:calc(var(--d,0s) - 2.3s)}
 @keyframes sw-squash{0%,30%,62%,100%{font-stretch:100%}40%,54%{font-stretch:64%}}
 @keyframes sw-o{
-  0%,30%{width:.78em;border-radius:999px;border-color:currentColor;transform:rotate(0)}
-  40%,54%{width:var(--pill,2.2em);border-radius:999px;border-color:var(--primary);transform:rotate(0)}
-  64%,72%{width:.72em;border-radius:.22em;border-color:var(--primary);transform:rotate(90deg)}
-  84%,100%{width:.78em;border-radius:999px;border-color:currentColor;transform:rotate(180deg)}
+  0%,30%{width:.78em;border-radius:999px;transform:rotate(0)}
+  40%,54%{width:var(--pill,2.2em);border-radius:999px;transform:rotate(0)}
+  64%,72%{width:.72em;border-radius:.22em;transform:rotate(90deg)}
+  84%,100%{width:.78em;border-radius:999px;transform:rotate(180deg)}
+}
+@keyframes sw-o-color{
+  0%,7.5%,21%,32.5%,46%,57.5%,71%,82.5%,96%,100%{border-color:currentColor}
+  10%,13.5%{border-color:var(--primary)}
+  16%,18%{border-color:#ec4899}
+  35%,38.5%{border-color:#e53935}
+  41%,43%{border-color:#468fea}
+  60%,63.5%{border-color:var(--highlight)}
+  66%,68%{border-color:var(--tertiary)}
+  85%,88.5%{border-color:#ec4899}
+  91%,93%{border-color:var(--primary)}
 }
 @media (prefers-reduced-motion: reduce){.sw,.glyph-o{animation:none}}
 .hero .float{position:absolute;pointer-events:none}
@@ -234,10 +246,8 @@ section[id]{scroll-margin-top:96px}
 .portrait{width:clamp(200px,24vw,300px);aspect-ratio:3/4;position:relative;isolation:isolate}
 .portrait .halo{position:absolute;z-index:-1;right:-24%;top:-18%;width:72%!important;height:auto!important;aspect-ratio:1}
 .portrait .spark{position:absolute;z-index:2;left:-14%;bottom:12%;width:28%!important;height:auto!important;aspect-ratio:1}
-.portrait .frame{position:absolute;inset:0;border-radius:var(--shape-xxl);overflow:hidden;background:#468fea;box-shadow:0 22px 48px -18px rgb(10 38 77 / .55);transition:border-radius 400ms var(--spring)}
-.portrait:hover .frame{border-radius:50%}
-.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 18%;transition:transform 600ms var(--spring)}
-.portrait:hover img{transform:scale(1.06)}
+.portrait .frame{position:absolute;inset:0;border-radius:var(--shape-xxl);overflow:hidden;background:#468fea;box-shadow:0 22px 48px -18px rgb(10 38 77 / .55)}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
 .portrait .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgb(10 38 77 / .72),rgb(70 143 234 / .24) 36%,transparent 58%);pointer-events:none}
 .portrait .note{position:absolute;z-index:1;bottom:16px;left:0;right:0;text-align:center;color:#fbf6ee}
 .hero-ctas{display:flex;flex-direction:column;align-items:flex-end;gap:var(--space-2);justify-self:end;text-align:right}
@@ -306,7 +316,6 @@ section[id]{scroll-margin-top:96px}
 .t-highlight{--bg:var(--highlight);--fg:var(--on-highlight);--acc:#ffd8a3}
 .t-primary-container{--bg:var(--primary-container);--fg:var(--on-primary-container);--acc:var(--primary)}
 .t-muted{--bg:var(--surface-container-high);--fg:var(--on-surface);--acc:var(--outline)}
-.sample-pill{padding:6px 14px;border-radius:var(--shape-full);background:var(--surface-container-high);color:var(--on-surface-variant)}
 .tix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-4);margin-top:var(--space-8)}
 @media (max-width:1000px){.tix{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.tix{grid-template-columns:minmax(0,1fr)}}
@@ -332,7 +341,7 @@ section[id]{scroll-margin-top:96px}
 .tix-item .fields{display:grid;grid-template-columns:repeat(2,auto);justify-content:start;gap:2px var(--space-5);margin-top:auto}
 .tix-item .fields span{font-family:var(--font-mono);font-size:10px;letter-spacing:1px;text-transform:uppercase;opacity:.8}
 .tix-item .fields b{font-size:13px;font-weight:600}
-.tix-item .mon{font-family:var(--font-mono);font-size:10px;letter-spacing:1.2px;text-transform:uppercase;opacity:.75}
+.tix-item .mon{font-family:var(--font-mono);font-size:9px;letter-spacing:.6px;text-transform:uppercase;white-space:nowrap;opacity:.75}
 .tix-item .yr{font-family:var(--font-display);font-style:italic;font-weight:500;font-size:28px;line-height:1}
 .tix-item .bars{width:44px;height:18px;margin-top:var(--space-1);background:repeating-linear-gradient(90deg,var(--fg) 0 2px,transparent 2px 4px,var(--fg) 4px 7px,transparent 7px 9px,var(--fg) 9px 10px,transparent 10px 13px);opacity:.85}
 
