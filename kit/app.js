@@ -13,7 +13,7 @@ window.__boot = function () {
     gmail: 'mailto:' + EMAIL,
     github: 'https://github.com/imbhuvanesh',
     linkedin: 'https://www.linkedin.com/in/imbhuvanesh',
-    instagram: 'https://www.instagram.com/bhuvy._/',
+    instagram: 'https://www.instagram.com/bcreatesz/',
     behance: 'https://www.behance.net/bhuvanesha1',
     coffee: 'https://buymeacoffee.com/bhuvaneshh',
   };
@@ -22,7 +22,7 @@ window.__boot = function () {
     { label: 'Gmail', handle: EMAIL, icon: 'inbox', href: LINKS.gmail },
     { label: 'GitHub', handle: 'imbhuvanesh', icon: 'code', href: LINKS.github },
     { label: 'LinkedIn', handle: 'imbhuvanesh', icon: 'work', href: LINKS.linkedin },
-    { label: 'Instagram', handle: 'bhuvy._', icon: 'photo_camera', href: LINKS.instagram },
+    { label: 'Instagram', handle: 'bcreatesz', icon: 'photo_camera', href: LINKS.instagram },
     { label: 'Behance', handle: 'bhuvanesha1', icon: 'palette', href: LINKS.behance },
     { label: 'Buy Me a Coffee', handle: 'bhuvaneshh', icon: 'coffee', href: LINKS.coffee },
   ];
